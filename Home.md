@@ -84,7 +84,7 @@ Update the track LED to indicate which slider is active.
 - X_OFFSET_SLIDER_MIDDLE = None
 - Y_OFFSET_SLIDER = 2
 - channel_names = ['Brilliance', 'Exposure', 'Highlights', 'Shadows', 'B...
-- hw_slider_buffer = [[0], [0], [0], [0], [0], [0], [0]]
+- hw_slider_buffer = \[[0], [0], [0], [0], [0], [0], [0]\]
 - last_channel = None
 - midi_note_to_applescript = {0: 'key code 36', 1: 'keystroke "e" using ...
 - outport = None
